@@ -1,6 +1,6 @@
 name: single_axis_wrap
 description: A Flutter widget that chooses one complete row or column based on available space.
-version: 2.0.0
+version: 2.0.1
 repository: https://github.com/omar-hanafy/single_axis_wrap
 homepage: https://github.com/omar-hanafy/single_axis_wrap
 topics:
@@ -22,3 +22,4 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
+  material_ui: ^1.11.1

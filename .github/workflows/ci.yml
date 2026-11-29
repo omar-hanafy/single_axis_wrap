@@ -48,17 +48,21 @@ jobs:
         run: flutter test
 
       - name: Resolve lower-bound dependencies
+        run: flutter pub downgrade --no-example
+
+      - name: Resolve lower-bound example dependencies
+        working-directory: example
         run: flutter pub downgrade
 
       - name: Analyze lower-bound dependencies
-        run: flutter analyze
+        run: flutter analyze --no-pub
 
       - name: Test lower-bound dependencies
-        run: flutter test
+        run: flutter test --no-pub
 
       - name: Test example with lower-bound dependencies
         working-directory: example
-        run: flutter test
+        run: flutter test --no-pub
 
   test-stable:
     name: Test on stable
