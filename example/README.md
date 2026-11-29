@@ -14,11 +14,10 @@ flutter run -d macos
 ```
 
 Choose another available device from `flutter devices` to run on other platforms.
-The example scaffolds follow the Flutter 3.47.7 toolchain:
 
 | Platform | Requirements |
 | --- | --- |
-| Android | Java 17, Gradle 9.3.1, AGP 9.1.0, Kotlin 2.4.0; minimum API 24 |
+| Android | Java 17, Gradle 9.5.0, AGP 9.3.3, Kotlin 2.4.20, minimum API 24 |
 | iOS | iOS 15.0 or newer; UIScene lifecycle |
 | macOS | macOS 12.0 or newer |
 

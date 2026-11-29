@@ -1,3 +1,5 @@
+// Keep public constructor arguments and mutable accessors consistent across
+// render properties, including those that invalidate layout in their setters.
 // ignore_for_file: prefer_initializing_formals, unnecessary_getters_setters
 
 import 'dart:async';
@@ -1062,7 +1064,7 @@ class RenderSingleAxisWrap extends RenderBox
     double spacing,
     int childCount,
   ) {
-    assert(childCount > 0);
+    assert(childCount > 0, 'Distributing space requires at least one child.');
 
     // Match WrapAlignment semantics: with one child, spaceBetween has no
     // between-space to distribute, so it behaves like start.

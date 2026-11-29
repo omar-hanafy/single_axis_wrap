@@ -10,6 +10,8 @@
 ///   axis-fit decision.
 /// * [LayoutDirectionCallback], the signature for the notification fired when
 ///   the chosen axis changes.
+///
+/// @docImport 'src/single_axis_wrap.dart';
 library;
 
 export 'src/single_axis_wrap.dart';
