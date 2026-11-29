@@ -167,7 +167,7 @@ Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
 
-This project is licensed under the BSD 3-Clause License. See [LICENSE](LICENSE)
+This project is licensed under the BSD 3-Clause License. See [LICENSE](https://pub.dev/packages/single_axis_wrap/license)
 for details.
 
 ## Support

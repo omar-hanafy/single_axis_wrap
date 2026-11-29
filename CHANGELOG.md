@@ -3,6 +3,7 @@
 ## 2.0.1
 
 - Updated the resizable example to use Flutter’s standalone Material widgets, so it analyzes cleanly on Flutter 3.50.
+- Fixed the license link in the generated API documentation.
 
 ## 2.0.0
 
